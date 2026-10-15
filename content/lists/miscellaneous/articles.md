@@ -61,6 +61,9 @@ Plastic eating mushrooms: a viable solution to plastic decomposition
 Pragmatism in Programming Proverbs
 - https://www.gingerbill.org/article/2020/05/31/programming-pragmatist-proverbs/
 
+Randal's Preferred Ticket Resolution Workflow — Index & Series Links
+- https://gist.github.com/RandalSchwartz/598a1f2b5760a23c1d70b57e9e85393f
+
 Roleplaying games 101
 - https://pelgranepress.com/roleplaying-games-101/
 
