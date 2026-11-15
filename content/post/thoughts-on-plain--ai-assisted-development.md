@@ -88,7 +88,7 @@ Randal Schwartz offers the quote (his own):
 
 That pretty much sums it up for me.
 
-I've seen some of the entries for the [Higgsfield GLobal Film Festival](https://higgsfield.ai/contests/higgsfield-global-film-festival). I've also seen some folks playing around with AI video (Kling, Veo, Seedance, etc.). It's starkly (and painfully) clear when somebody has a background in film versus scenarios where the creator is quite obviously an untrained amateur. I believe software projects show similar patterns in skilled/trained vs untrained/amateur use.
+I've seen some of the entries for the [Higgsfield Global Film Festival](https://higgsfield.ai/contests/higgsfield-global-film-festival). I've also seen some folks playing around with AI video (Kling, Veo, Seedance, etc.). It's starkly (and painfully) clear when somebody has a background in film versus scenarios where the creator is quite obviously an untrained amateur. I believe software projects show similar patterns in skilled/trained vs untrained/amateur use.
 
 Additionally, I would like to highlight that "it is what you make it". If you dump the code and run, the only potential value is the itch you scratched along the way. On the other hand, if you take the opportunity to review and learn during the process, it results in an asset that scratches your proverbial itch, but also enhances your own skillset too.
 
