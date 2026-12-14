@@ -76,6 +76,9 @@ Mutants & Masterminds (OGL)
 Mythras Imperative (ORC)
 - https://thedesignmechanism.com/mythras-imperative/
 
+Olde Swords Reign (CC)
+- https://osreign.com/
+
 Open Adventure (CC)
 - https://aelira.com/openadventure/
 

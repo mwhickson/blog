@@ -7,6 +7,9 @@ type = "page"
     showdate = false
 +++
 
+$10 Microcontroller Board Emulates Over 15 Classic Systems
+- https://hackaday.com/2026/12/02/10-microcontroller-board-emulates-over-15-classic-systems/
+
 Atari VCS
 - https://atari.com/pages/atari-vcs
 

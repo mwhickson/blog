@@ -7,6 +7,9 @@ type = "page"
     showdate = false
 +++
 
+AI Makes Individuals Faster but Teams Slower
+- https://hbr.org/2026/12/ai-makes-individuals-faster-but-teams-slower
+
 AI Slop FM radio experiment puts machines on trial, one dodgy tune at a time
 - https://www.theregister.com/offbeat/2026/11/09/ai-slop-fm-radio-experiment-puts-machines-on-trial-one-dodgy-tune-at-a-time/5308161
 
@@ -99,6 +102,9 @@ Running A Minecraft Server On A WiFi Light Bulb
 
 Silence of the dice
 - https://latenightzen.blogspot.com/2020/02/silence-of-dice.html
+
+Singer nails her 2nd chance at O Canada | The Moment
+- https://www.cbc.ca/player/play/video/9.7444368?cmp=rss
 
 Sunk Cost Fallacy as a Feature
 - https://www.vaines.org/posts/2026-07-20-sunk-cost-fallacy-as-a-feature/

@@ -156,6 +156,9 @@ Wren
 Xojo
 - https://www.xojo.com/
 
+Zero C#
+- https://onurgumus.github.io/zero-csharp/index.html
+
 ## Operating Systems
 
 AROS
@@ -188,6 +191,9 @@ Pop!_OS
 
 RISC OS
 - https://www.riscosopen.org/content/
+
+Tiny Hat
+- https://roboticoverlords.org/tinyhat/
 
 Ubuntu
 - https://ubuntu.com/
